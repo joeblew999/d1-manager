@@ -1,3 +1,8 @@
+> **Mise retirement:** the setup, task tables and deployment examples below describe
+> the retired fork automation and are historical, not runnable instructions.
+> Use [MISE-RETIREMENT.md](MISE-RETIREMENT.md), `mise.toml` and the upstream README
+> for the current task set and manual setup. Do not recreate shared imports.
+
 # Notes for Claude — joeblew999/d1-manager
 
 This is **joeblew999's fork** of [neverinfamous/d1-manager](https://github.com/neverinfamous/d1-manager).

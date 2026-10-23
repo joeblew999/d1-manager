@@ -5,7 +5,7 @@ node                     = "24"
 "npm:wrangler"           = "4.84.1"
 "github:jdx/fnox"        = "1.24"
 "github:nushell/nushell" = "0.112"
-"cargo:usage-cli"        = "3"
+usage                    = "7.1.0"  # a prebuilt binary: cargo:usage-cli needed Rust to compile
 
 [env]
 DEFAULT_ENV    = "production"

@@ -5,7 +5,7 @@ node                     = "latest"
 "npm:wrangler" = "latest"
 "fnox" = "latest"
 "github:nushell/nushell" = "latest"
-usage                    = "7.1.0"  # a prebuilt binary: cargo:usage-cli needed Rust to compile
+usage                    = "latest"  # a prebuilt binary: cargo:usage-cli needed Rust to compile
 
 [env]
 DEFAULT_ENV    = "production"
